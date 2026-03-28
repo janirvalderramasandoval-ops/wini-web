@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WINI Perú - Agua Premium</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #111;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    header img {
+      height: 80px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom, #ffffff, #eaf6ff);
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #0a2540;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+
+    .productos {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .productos h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      padding: 30px;
+      border-radius: 15px;
+      border: 1px solid #eee;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .price {
+      font-size: 1.4em;
+      margin-top: 10px;
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    .benefits {
+      background: #f7fbff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .benefits h2 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    footer {
+      background: #0a2540;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="/mnt/data/WINI para camisetas.png" alt="WINI logo">
+</header>
+
+<section class="hero">
+  <h1>Pureza que se siente</h1>
+  <p>Agua premium peruana · 100% pura · control de calidad</p>
+  <a href="https://wa.me/51999999999" class="btn">Comprar por WhatsApp</a>
+</section>
+
+<section class="productos">
+  <h2>Nuestros Productos</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Botella 500 - 600 ml</h3>
+      <p>Ideal para el día a día</p>
+      <div class="price">S/ 1.00 – 2.50</div>
+    </div>
+
+    <div class="card">
+      <h3>Botella 1.5 L – 2.5 L</h3>
+      <p>Mayor hidratación</p>
+      <div class="price">S/ 3.00 – 5.00</div>
+    </div>
+
+    <div class="card">
+      <h3>Bidón 7 Litros</h3>
+      <p>Perfecto para hogar o negocio</p>
+      <div class="price">S/ 6.00 – 8.10</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="benefits">
+  <h2>¿Por qué elegir WINI?</h2>
+  <p>✔ 100% pura</p>
+  <p>✔ Control de calidad premium</p>
+  <p>✔ Hidratación saludable y segura</p>
+</section>
+
+<footer>
+  <p>© 2026 WINI Perú · Agua Premium</p>
+</footer>
+
+</body>
+</html>
